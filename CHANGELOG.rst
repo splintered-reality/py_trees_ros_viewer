@@ -2,6 +2,12 @@
 Changelog
 =========
 
+0.3.1 (2026-12-29)
+------------------
+* [package] Add missing rcl_interfaces dep (`#60 <https://github.com/splintered-reality/py_trees_ros_viewer/issues/60>`_)
+* [infra] Fix build warnings (`#58 <https://github.com/splintered-reality/py_trees_ros_viewer/issues/58>`_)
+* Contributors: Sebastian Castro
+
 0.3.0 (2026-07-13)
 ------------------
 * [code] Handle SIGTERM using on_shutdown function (`#56 <https://github.com/splintered-reality/py_trees_ros_viewer/issues/56>`_)
